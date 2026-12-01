@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans Thai', system-ui, sans-serif;
+  --color-accent: #ff5fa2;
+  --color-accent-soft: #ffe3f0;
+  --color-ink: #1d1b22;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-zinc-50 text-ink antialiased; line-height: 1.6; }

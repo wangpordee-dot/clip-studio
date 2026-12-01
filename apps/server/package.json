@@ -1,0 +1,25 @@
+{
+  "name": "@clip-studio/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false --exclude \"**/node_modules/**\" --exclude \"../../data/**\" src/index.ts",
+    "start": "cross-env NODE_ENV=production tsx src/index.ts"
+  },
+  "dependencies": {
+    "@clip-studio/shared": "*",
+    "@fastify/middie": "^9.4.0",
+    "@fastify/multipart": "^10.1.9",
+    "@fastify/static": "^11.0.0",
+    "better-sqlite3": "^13.2.0",
+    "cross-env": "^10.1.0",
+    "fastify": "^5.12.8",
+    "nanoid": "^6.0.2",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0"
+  }
+}

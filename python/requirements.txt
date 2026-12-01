@@ -1,0 +1,2 @@
+faster-whisper>=1.2,<2
+# Phase 4–6 (face tracking / segmentation) จะเพิ่ม mediapipe + opencv-python

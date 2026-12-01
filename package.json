@@ -1,0 +1,23 @@
+{
+  "name": "clip-studio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "npm run dev -w @clip-studio/server",
+    "build": "npm run build -w @clip-studio/web",
+    "start": "npm run start -w @clip-studio/server",
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/shared && tsc -p apps/server && tsc -p apps/web",
+    "setup:py": "node scripts/setup-python.mjs",
+    "check": "node scripts/check-deps.mjs",
+    "make-test-clip": "node scripts/make-test-clip.mjs",
+    "gen-sfx": "node scripts/gen-sfx.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

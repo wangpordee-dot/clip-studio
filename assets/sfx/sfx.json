@@ -1,0 +1,59 @@
+[
+  {
+    "id": "ding",
+    "name": "Ding",
+    "category": "accent",
+    "tags": [
+      "เน้น",
+      "ตัวเลข",
+      "สำเร็จ"
+    ],
+    "file": "ding.wav",
+    "license": "placeholder (สร้างด้วย FFmpeg)"
+  },
+  {
+    "id": "pop",
+    "name": "Pop",
+    "category": "text",
+    "tags": [
+      "ข้อความเด้ง",
+      "word pop"
+    ],
+    "file": "pop.wav",
+    "license": "placeholder (สร้างด้วย FFmpeg)"
+  },
+  {
+    "id": "whoosh",
+    "name": "Whoosh",
+    "category": "transition",
+    "tags": [
+      "เปลี่ยนฉาก",
+      "transition"
+    ],
+    "file": "whoosh.wav",
+    "license": "placeholder (สร้างด้วย FFmpeg)"
+  },
+  {
+    "id": "punch",
+    "name": "Punch",
+    "category": "impact",
+    "tags": [
+      "punch-in",
+      "มุก",
+      "พีค"
+    ],
+    "file": "punch.wav",
+    "license": "placeholder (สร้างด้วย FFmpeg)"
+  },
+  {
+    "id": "click",
+    "name": "Click",
+    "category": "ui",
+    "tags": [
+      "คลิก",
+      "เบา"
+    ],
+    "file": "click.wav",
+    "license": "placeholder (สร้างด้วย FFmpeg)"
+  }
+]
